@@ -28,3 +28,4 @@ async def remind(update: Update, context: ContextTypes.DEFAULT_TYPE):
         lambda ctx: ctx.bot.send_message(update.effective_chat.id, f"⏰ Reminder: {msg}"),
         when=minutes * 60
     )
+
